@@ -1,0 +1,6 @@
+{
+  "name": "BitShield",
+  "description": "Privacy-first Android web browser with tracker blocking, instant Fire data wipe, and live Binary (UTF-8) Web Reader & Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

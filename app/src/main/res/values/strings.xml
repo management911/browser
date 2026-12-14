@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BitShield</string>
+    <string name="tagline">تصفح خاص • قراءة وتعديل المواقع بالبيناري</string>
+    <string name="search_or_url_hint">ابحث بخصوصية أو أدخل رابطاً...</string>
+    <string name="fire_button_desc">حرق البيانات والتبويبات فوراً</string>
+    <string name="fire_dialog_title">حرق جميع بيانات التصفح؟</string>
+    <string name="fire_dialog_body">سيتم إغلاق جميع التبويبات ومسح ملفات تعريف الارتباط، السجل المؤقت، والتخزين المحلي فوراً.</string>
+    <string name="fire_confirm">حرق الكل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="privacy_dashboard_title">درع الخصوصية</string>
+    <string name="trackers_blocked_label">متعقبات تم حظرها</string>
+    <string name="binary_studio_title">مختبر البيناري والمحرر المباشر</string>
+    <string name="apply_to_page">تطبيق على الموقع</string>
+    <string name="save_snapshot">حفظ النسخة</string>
+    <string name="reset_original">استعادة الأصل</string>
+    <string name="bookmarks_and_snapshots">المفضلة والنسخ المحفوظة</string>
+    <string name="settings_title">إعدادات الخصوصية</string>
+</resources>
