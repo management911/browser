@@ -1,4 +1,4 @@
-name: Build Web to Android APK
+name: Build Android APK
 
 on:
   push:
@@ -13,37 +13,25 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Install dependencies & Build Web App
-        run: |
-          npm install
-          npm run build
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
 
-      - name: Setup Capacitor and Android
-        run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
-          npx cap init "BrowserApp" "com.management.browser" --web-dir=dist
-          npx cap add android
-          npx cap sync android
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
 
       - name: Build Debug APK
-        run: |
-          cd android
-          chmod +x gradlew
-          ./gradlew assembleDebug
+        run: gradle assembleDebug --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
